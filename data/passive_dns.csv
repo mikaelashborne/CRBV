@@ -1,0 +1,7 @@
+first_seen,last_seen,rrtype,name,value,source,notes
+2026-03-02,2026-03-29,CNAME,login.black-meridian.example,edge.pages.example,passive-cache,vanity front only
+2026-03-02,2026-03-29,A,edge.pages.example,104.21.12.44,passive-cache,shared proxy
+2026-03-16,2026-04-08,CNAME,telemetry.black-meridian.example,collector.northstar-telemetry.net,passive-cache,pivot target
+2026-03-16,2026-03-24,A,collector.northstar-telemetry.net,45.83.19.204,passive-cache,pre-proxy origin
+2026-03-25,2026-04-08,A,collector.northstar-telemetry.net,172.67.19.91,passive-cache,proxy edge
+2026-04-02,2026-04-28,TXT,_archive.northstar-telemetry.net,"mirror=enabled; bucket=redacted",passive-cache,post-cleanup
